@@ -15,9 +15,13 @@ print(underscore)
 lives = 6
 print("you have", lives, "lives left")
 
-# while True:
-#     word_choose = input("Enter your word choice:" )
-#     if word_choose == words:
+while True:
+    charr = input("Enter your word choice:" )
+    for char in word :
+        if char == charr :
+            print(char,end = '')
+            else :
+                print('_', end)
 
 
 
