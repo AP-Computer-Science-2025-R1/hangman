@@ -1,14 +1,26 @@
 import random
 
-list = ["mamaguevo", "llegaron", "los", "gringos"]
+list = '''mamaguevo llegaron los gringos'''
 
-word = random.choice(list)
+words = list.split(' ')
 
-# print(word)
+word = random.choice(words)
+
+print(word)
 
 underscore = "_" * len(word)
 
 print(underscore)
 
-while True:
+lives = 6
+print("you have", lives, "lives left")
+
+# while True:
+#     word_choose = input("Enter your word choice:" )
+#     if word_choose == words:
+
+
+
+
+    
     
